@@ -276,8 +276,8 @@
     </div>
 
     <div class="card">
-      <button class="filebtn dl" id="dlBtn">画像を保存する</button>
-      <p class="note">完成イメージがPNG画像としてダウンロードされます。InstagramやLINEでの紹介にそのまま使えます。</p>
+      <button class="filebtn dl" id="dlBtn">画像を保存する（長押しで保存）</button>
+      <p class="note">ボタンを押すと画像が表示されます。<strong>長押し→「写真に追加」</strong>でカメラロールに保存できます。PCは右クリック→名前を付けて保存。</p>
     </div>
 
   </div>
@@ -636,13 +636,30 @@
     state.shadow = e.target.value/100; draw();
   });
 
-  // ===== ダウンロード =====
+  // ===== 保存（ポップアップ表示→長押しで写真に保存） =====
+  // モーダル要素を動的に作成
+  const modal = document.createElement('div');
+  modal.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:999;flex-direction:column;align-items:center;justify-content:center;padding:20px;';
+  const modalImg = document.createElement('img');
+  modalImg.style.cssText = 'max-width:100%;max-height:75vh;box-shadow:0 8px 40px rgba(0,0,0,.6);border-radius:2px;';
+  const modalMsg = document.createElement('p');
+  modalMsg.style.cssText = 'color:#FFF;margin-top:18px;font-size:15px;letter-spacing:.1em;text-align:center;line-height:1.8;';
+  modalMsg.innerHTML = '画像を<strong>長押し</strong>して「写真に追加」を選んでください<br><span style="font-size:12px;opacity:.7;">（PCの場合は右クリック→「名前を付けて画像を保存」）</span>';
+  const closeBtn = document.createElement('button');
+  closeBtn.textContent = '閉じる';
+  closeBtn.style.cssText = 'margin-top:20px;padding:10px 36px;background:transparent;border:1px solid rgba(255,255,255,.5);color:#FFF;font-size:14px;letter-spacing:.1em;cursor:pointer;border-radius:2px;';
+  closeBtn.onclick = ()=>{ modal.style.display='none'; };
+  modal.appendChild(modalImg);
+  modal.appendChild(modalMsg);
+  modal.appendChild(closeBtn);
+  document.body.appendChild(modal);
+
   document.getElementById('dlBtn').addEventListener('click',()=>{
-    const a = document.createElement('a');
-    a.download = 'room-preview.png';
-    a.href = cv.toDataURL('image/png');
-    a.click();
+    modalImg.src = cv.toDataURL('image/png');
+    modal.style.display = 'flex';
   });
+  // モーダル背景タップで閉じる
+  modal.addEventListener('click', e=>{ if(e.target===modal) modal.style.display='none'; });
 
   draw();
 })();
