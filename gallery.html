@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作品ギャラリー | Motoko Ueda</title>
+<style>
+:root { --ink:#2c2c2a; --sub:#75746e; --line:#e5e3da; --bg:#faf9f5; --accent:#b0543f; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Hiragino Mincho ProN","Yu Mincho",serif; }
+header { text-align:center; padding:44px 16px 10px; }
+header h1 { font-size:26px; font-weight:600; letter-spacing:.14em; margin:0 0 8px; }
+header p { color:var(--sub); font-size:13px; letter-spacing:.06em; margin:4px 0;
+  font-family:"Hiragino Sans","Yu Gothic",sans-serif; }
+.grid { display:grid; gap:18px; padding:22px 16px 60px; max-width:1100px; margin:auto;
+  grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden;
+  text-decoration:none; color:inherit; transition:box-shadow .2s, transform .2s; display:block; }
+.card:hover { box-shadow:0 6px 22px rgba(0,0,0,.10); transform:translateY(-2px); }
+.imgwrap { aspect-ratio:4/3; background:#f1efe8; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.imgwrap img { width:100%; height:100%; object-fit:cover; }
+.body { padding:12px 14px 14px; }
+.name { font-size:15.5px; font-weight:600; letter-spacing:.04em; }
+.meta { font-size:12px; color:var(--sub); margin-top:4px;
+  font-family:"Hiragino Sans","Yu Gothic",sans-serif; }
+.meta .dim { margin-left:.6em }
+.row { display:flex; justify-content:space-between; align-items:center; margin-top:8px;
+  font-family:"Hiragino Sans","Yu Gothic",sans-serif; }
+.price { font-size:14px; font-weight:600; }
+.likes { font-size:12.5px; color:var(--accent); }
+footer { text-align:center; color:var(--sub); font-size:12px; padding:0 16px 40px;
+  font-family:"Hiragino Sans","Yu Gothic",sans-serif; }
+</style>
+</head>
+<body>
+<header>
+  <h1>作品ギャラリー</h1>
+  <p>Motoko Ueda ｜ 油彩・水彩 全65点（人気順）</p>
+  <p>作品をタップすると販売ページが開きます</p>
+</header>
+<div class="grid">
+<a class="card" href="https://jp.mercari.com/item/m96682213349" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m96682213349_1.jpg" alt="ブーゲンビリア" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m96682213349_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ブーゲンビリア</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 9</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m88400738517" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m88400738517_1.jpg" alt="夕日に映える" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m88400738517_1.jpg'"></div>
+  <div class="body">
+    <div class="name">夕日に映える</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 6</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m72934214756" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m72934214756_1.jpg" alt="牡丹 貴婦人" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m72934214756_1.jpg'"></div>
+  <div class="body">
+    <div class="name">牡丹 貴婦人</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥16,800</span><span class="likes">♥ 5</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m46507222609" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m46507222609_1.jpg" alt="陽 光" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m46507222609_1.jpg'"></div>
+  <div class="body">
+    <div class="name">陽 光</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 5</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m66173706437" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m66173706437_1.jpg" alt="白川郷の秋" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m66173706437_1.jpg'"></div>
+  <div class="body">
+    <div class="name">白川郷の秋</div>
+    <div class="meta">油彩・P10<span class="dim">53.0×41.0cm</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 5</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m71046881031" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m71046881031_1.jpg" alt="KOBEポートタワー" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m71046881031_1.jpg'"></div>
+  <div class="body">
+    <div class="name">KOBEポートタワー</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 5</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m61337436764" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m61337436764_1.jpg" alt="花 薔薇 22-01" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m61337436764_1.jpg'"></div>
+  <div class="body">
+    <div class="name">花 薔薇 22-01</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥12,800</span><span class="likes">♥ 5</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m13884515793" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m13884515793_1.jpg" alt="奥入瀬渓流" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m13884515793_1.jpg'"></div>
+  <div class="body">
+    <div class="name">奥入瀬渓流</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥15,800</span><span class="likes">♥ 4</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m56133639144" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m56133639144_1.jpg" alt="秋 色" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m56133639144_1.jpg'"></div>
+  <div class="body">
+    <div class="name">秋 色</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 4</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m43008267037" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m43008267037_1.jpg" alt="温泉街の冬景色" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m43008267037_1.jpg'"></div>
+  <div class="body">
+    <div class="name">温泉街の冬景色</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 4</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m82848613497" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m82848613497_1.jpg" alt="大王さくら" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m82848613497_1.jpg'"></div>
+  <div class="body">
+    <div class="name">大王さくら</div>
+    <div class="meta">油彩・3D<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,000</span><span class="likes">♥ 4</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m93365703821" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m93365703821_1.jpg" alt="果物" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m93365703821_1.jpg'"></div>
+  <div class="body">
+    <div class="name">果物</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,000</span><span class="likes">♥ 4</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m79471148782" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m79471148782_1.jpg" alt="夏の海" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m79471148782_1.jpg'"></div>
+  <div class="body">
+    <div class="name">夏の海</div>
+    <div class="meta">油彩・3D<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥11,900</span><span class="likes">♥ 4</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m83361747235" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m83361747235_1.jpg" alt="中世の街並み" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m83361747235_1.jpg'"></div>
+  <div class="body">
+    <div class="name">中世の街並み</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥26,800</span><span class="likes">♥ 3</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m73105051954" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m73105051954_1.jpg" alt="花 かご" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m73105051954_1.jpg'"></div>
+  <div class="body">
+    <div class="name">花 かご</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥15,000</span><span class="likes">♥ 3</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m95104474231" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m95104474231_1.jpg" alt="レマン湖" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m95104474231_1.jpg'"></div>
+  <div class="body">
+    <div class="name">レマン湖</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 3</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m55604038903" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m55604038903_1.jpg" alt="胡蝶蘭" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m55604038903_1.jpg'"></div>
+  <div class="body">
+    <div class="name">胡蝶蘭</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥12,800</span><span class="likes">♥ 3</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m19462246270" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m19462246270_1.jpg" alt="竹林の道" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m19462246270_1.jpg'"></div>
+  <div class="body">
+    <div class="name">竹林の道</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥31,800</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m61936678340" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m61936678340_1.jpg" alt="屋久島の蒼い森" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m61936678340_1.jpg'"></div>
+  <div class="body">
+    <div class="name">屋久島の蒼い森</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥28,900</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m76761110743" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m76761110743_1.jpg" alt="なつかしい風景" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m76761110743_1.jpg'"></div>
+  <div class="body">
+    <div class="name">なつかしい風景</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥27,800</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m17753949430" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m17753949430_1.jpg" alt="月と桜 金箔" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m17753949430_1.jpg'"></div>
+  <div class="body">
+    <div class="name">月と桜 金箔</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥19,800</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m23248706898" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m23248706898_1.jpg" alt="お花畑でかくれんぼ" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m23248706898_1.jpg'"></div>
+  <div class="body">
+    <div class="name">お花畑でかくれんぼ</div>
+    <div class="meta">油彩・F10<span class="dim">53.0×45.5cm</span></div>
+    <div class="row"><span class="price">¥16,900</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m74968142089" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m74968142089_1.jpg" alt="黄色いラン" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m74968142089_1.jpg'"></div>
+  <div class="body">
+    <div class="name">黄色いラン</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥15,000</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m53913935357" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m53913935357_1.jpg" alt="バラの花籠" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m53913935357_1.jpg'"></div>
+  <div class="body">
+    <div class="name">バラの花籠</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥15,000</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m36240245648" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m36240245648_1.jpg" alt="バラ" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m36240245648_1.jpg'"></div>
+  <div class="body">
+    <div class="name">バラ</div>
+    <div class="meta">油彩・3D<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m25648453622" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m25648453622_1.jpg" alt="伊豆の夕景" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m25648453622_1.jpg'"></div>
+  <div class="body">
+    <div class="name">伊豆の夕景</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m57954312133" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m57954312133_1.jpg" alt="サントリーニ島" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m57954312133_1.jpg'"></div>
+  <div class="body">
+    <div class="name">サントリーニ島</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m17074750290" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m17074750290_1.jpg" alt="イレーヌ嬢 模写" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m17074750290_1.jpg'"></div>
+  <div class="body">
+    <div class="name">イレーヌ嬢 模写</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥12,800</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m39733164672" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m39733164672_1.jpg" alt="森の中" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m39733164672_1.jpg'"></div>
+  <div class="body">
+    <div class="name">森の中</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥12,000</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m30112877265" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m30112877265_1.jpg" alt="すずらん" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m30112877265_1.jpg'"></div>
+  <div class="body">
+    <div class="name">すずらん</div>
+    <div class="meta">油彩・F4<span class="dim">33.3×24.2cm</span></div>
+    <div class="row"><span class="price">¥11,500</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m80696143250" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m80696143250_1.jpg" alt="雨上がり" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m80696143250_1.jpg'"></div>
+  <div class="body">
+    <div class="name">雨上がり</div>
+    <div class="meta">油彩・P4<span class="dim">33.3×22.0cm</span></div>
+    <div class="row"><span class="price">¥10,000</span><span class="likes">♥ 2</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m55856544864" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m55856544864_1.jpg" alt="シャクヤク" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m55856544864_1.jpg'"></div>
+  <div class="body">
+    <div class="name">シャクヤク</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥16,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m35105180390" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m35105180390_1.jpg" alt="フランスの街並み" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m35105180390_1.jpg'"></div>
+  <div class="body">
+    <div class="name">フランスの街並み</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥15,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m73110233243" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m73110233243_1.jpg" alt="ミモザ" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m73110233243_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ミモザ</div>
+    <div class="meta">油彩・P6<span class="dim">41.0×27.3cm</span></div>
+    <div class="row"><span class="price">¥15,000</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m74396434357" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m74396434357_1.jpg" alt="伊根の舟屋" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m74396434357_1.jpg'"></div>
+  <div class="body">
+    <div class="name">伊根の舟屋</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m15140997668" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m15140997668_1.jpg" alt="モネの池" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m15140997668_1.jpg'"></div>
+  <div class="body">
+    <div class="name">モネの池</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m62807664555" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m62807664555_1.jpg" alt="入り江" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m62807664555_1.jpg'"></div>
+  <div class="body">
+    <div class="name">入り江</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m46428307479" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m46428307479_1.jpg" alt="キングサリの庭" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m46428307479_1.jpg'"></div>
+  <div class="body">
+    <div class="name">キングサリの庭</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m80747767363" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m80747767363_1.jpg" alt="湖畔" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m80747767363_1.jpg'"></div>
+  <div class="body">
+    <div class="name">湖畔</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥12,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m57259089960" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m57259089960_1.jpg" alt="リバーサイド" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m57259089960_1.jpg'"></div>
+  <div class="body">
+    <div class="name">リバーサイド</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥12,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m70045721537" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m70045721537_1.jpg" alt="湖畔の冬" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m70045721537_1.jpg'"></div>
+  <div class="body">
+    <div class="name">湖畔の冬</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥11,000</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m45028561793" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m45028561793_1.jpg" alt="空色の街" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m45028561793_1.jpg'"></div>
+  <div class="body">
+    <div class="name">空色の街</div>
+    <div class="meta">油彩・3D<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥10,800</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m52484378314" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m52484378314_1.jpg" alt="ひまわり" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m52484378314_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ひまわり</div>
+    <div class="meta">水彩・F4<span class="dim">33.3×24.2cm</span></div>
+    <div class="row"><span class="price">¥9,900</span><span class="likes">♥ 1</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m71675004829" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m71675004829_1.jpg" alt="胡蝶蘭" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m71675004829_1.jpg'"></div>
+  <div class="body">
+    <div class="name">胡蝶蘭</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥32,900</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m66107896991" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m66107896991_1.jpg" alt="輝く海" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m66107896991_1.jpg'"></div>
+  <div class="body">
+    <div class="name">輝く海</div>
+    <div class="meta">油彩・F8<span class="dim">45.5×38.0cm</span></div>
+    <div class="row"><span class="price">¥32,000</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m17368352528" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m17368352528_1.jpg" alt="ハスと太鼓橋" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m17368352528_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ハスと太鼓橋</div>
+    <div class="meta">油彩・P10<span class="dim">53.0×41.0cm</span></div>
+    <div class="row"><span class="price">¥29,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m93099301684" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m93099301684_1.jpg" alt="雲 海" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m93099301684_1.jpg'"></div>
+  <div class="body">
+    <div class="name">雲 海</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥28,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m20970703417" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m20970703417_1.jpg" alt="白い牡丹" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m20970703417_1.jpg'"></div>
+  <div class="body">
+    <div class="name">白い牡丹</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥16,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m13920071024" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m13920071024_1.jpg" alt="ボタン園" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m13920071024_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ボタン園</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥16,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m44361372934" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m44361372934_1.jpg" alt="牡丹 百花王" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m44361372934_1.jpg'"></div>
+  <div class="body">
+    <div class="name">牡丹 百花王</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥16,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m89296928712" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m89296928712_1.jpg" alt="さくらとこぼれ陽" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m89296928712_1.jpg'"></div>
+  <div class="body">
+    <div class="name">さくらとこぼれ陽</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥16,000</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m62449312017" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m62449312017_1.jpg" alt="日本の風景 茅葺き屋根" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m62449312017_1.jpg'"></div>
+  <div class="body">
+    <div class="name">日本の風景 茅葺き屋根</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥14,900</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m81261182041" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m81261182041_1.jpg" alt="ザクロ" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m81261182041_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ザクロ</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m79375726686" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m79375726686_1.jpg" alt="ブーゲンビリアの街角" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m79375726686_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ブーゲンビリアの街角</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥14,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m53453823314" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m53453823314_1.jpg" alt="大草原" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m53453823314_1.jpg'"></div>
+  <div class="body">
+    <div class="name">大草原</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥13,900</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m40171934206" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m40171934206_1.jpg" alt="バラ" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m40171934206_1.jpg'"></div>
+  <div class="body">
+    <div class="name">バラ</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥13,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m62883835795" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m62883835795_1.jpg" alt="華" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m62883835795_1.jpg'"></div>
+  <div class="body">
+    <div class="name">華</div>
+    <div class="meta">水彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,000</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m51609181443" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m51609181443_1.jpg" alt="ブーゲンビリアの街かど" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m51609181443_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ブーゲンビリアの街かど</div>
+    <div class="meta">水彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥13,000</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m45841331843" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m45841331843_1.jpg" alt="天空の城" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m45841331843_1.jpg'"></div>
+  <div class="body">
+    <div class="name">天空の城</div>
+    <div class="meta">油彩・F6<span class="dim">41.0×31.8cm</span></div>
+    <div class="row"><span class="price">¥12,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m34416702647" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m34416702647_1.jpg" alt="路地裏のパン屋" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m34416702647_1.jpg'"></div>
+  <div class="body">
+    <div class="name">路地裏のパン屋</div>
+    <div class="meta">油彩<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥12,800</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m29064320962" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m29064320962_1.jpg" alt="夕景とコスモス" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m29064320962_1.jpg'"></div>
+  <div class="body">
+    <div class="name">夕景とコスモス</div>
+    <div class="meta">油彩・P6<span class="dim">41.0×27.3cm</span></div>
+    <div class="row"><span class="price">¥12,000</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m40544692792" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m40544692792_1.jpg" alt="ポピー" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m40544692792_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ポピー</div>
+    <div class="meta">油彩・3D<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥11,900</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m28866299123" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m28866299123_1.jpg" alt="イチゴ" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m28866299123_1.jpg'"></div>
+  <div class="body">
+    <div class="name">イチゴ</div>
+    <div class="meta">油彩・F4<span class="dim">33.3×24.2cm</span></div>
+    <div class="row"><span class="price">¥11,500</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m74920211954" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m74920211954_1.jpg" alt="見つめ愛" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m74920211954_1.jpg'"></div>
+  <div class="body">
+    <div class="name">見つめ愛</div>
+    <div class="meta">油彩・3D<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥10,000</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+<a class="card" href="https://jp.mercari.com/item/m41641628538" target="_blank" rel="noopener">
+  <div class="imgwrap"><img src="https://static.mercdn.net/item/jpeg/m41641628538_1.jpg" alt="ウグイス" loading="lazy"
+    onerror="this.onerror=null;this.src='https://static.mercdn.net/thumb/item/jpeg/m41641628538_1.jpg'"></div>
+  <div class="body">
+    <div class="name">ウグイス</div>
+    <div class="meta">油彩・3D<span class="dim">サイズ要確認</span></div>
+    <div class="row"><span class="price">¥9,900</span><span class="likes">♥ 0</span></div>
+  </div>
+</a>
+</div>
+<footer>© Motoko Ueda</footer>
+</body>
+</html>
